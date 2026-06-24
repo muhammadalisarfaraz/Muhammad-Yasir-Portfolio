@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexTech Labs — Muhammad Yasir</title>
+  <link rel="stylesheet" href="portfolio_style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Cabinet+Grotesk:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Custom Cursor -->
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+
+<!-- Noise Overlay -->
+<div class="noise"></div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <span class="logo-bracket">[</span>
+    NexTech<span class="logo-accent">Labs</span>
+    <span class="logo-bracket">]</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="projects.html" class="nav-link">Projects</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+  </div>
+  <div class="nav-status">
+    <span class="status-dot"></span>
+    <span>Available for work</span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg">
+    <div class="hero-grid"></div>
+    <div class="hero-glow g1"></div>
+    <div class="hero-glow g2"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="tag-line"></span>
+      <span>Full Stack Developer & AI Engineer</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line-wrap"><span class="line animate-line" style="animation-delay:0.1s">Muhammad</span></span>
+      <span class="line-wrap"><span class="line animate-line" style="animation-delay:0.2s">Yasir<span class="title-dot">.</span></span></span>
+    </h1>
+
+    <p class="hero-sub animate-fade" style="animation-delay:0.5s">
+      Building intelligent systems at the intersection of<br>
+      <span class="highlight">AI</span>, <span class="highlight">Web3</span> & <span class="highlight">Computer Vision</span>
+    </p>
+
+    <div class="hero-actions animate-fade" style="animation-delay:0.7s">
+      <a href="projects.html" class="btn-primary">View Projects →</a>
+      <a href="contact.html" class="btn-ghost">Let's Talk</a>
+    </div>
+
+    <div class="hero-stats animate-fade" style="animation-delay:0.9s">
+      <div class="stat">
+        <span class="stat-num">5</span>
+        <span class="stat-label">Projects Built</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">3+</span>
+        <span class="stat-label">AI Systems</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num">∞</span>
+        <span class="stat-label">Learning</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual animate-fade" style="animation-delay:0.4s">
+    <div class="code-window">
+      <div class="code-bar">
+        <span class="dot r"></span>
+        <span class="dot y"></span>
+        <span class="dot g"></span>
+        <span class="code-title">nextech.py</span>
+      </div>
+      <div class="code-body">
+        <div class="code-line"><span class="kw">class</span> <span class="cls">NexTechLabs</span>:</div>
+        <div class="code-line indent"><span class="kw">def</span> <span class="fn">__init__</span>(self):</div>
+        <div class="code-line indent2"><span class="var">self</span>.name = <span class="str">"Muhammad Yasir"</span></div>
+        <div class="code-line indent2"><span class="var">self</span>.role = <span class="str">"AI Engineer"</span></div>
+        <div class="code-line indent2"><span class="var">self</span>.skills = [</div>
+        <div class="code-line indent3"><span class="str">"Python"</span>, <span class="str">"JavaScript"</span>,</div>
+        <div class="code-line indent3"><span class="str">"AI/ML"</span>, <span class="str">"Web3"</span>,</div>
+        <div class="code-line indent3"><span class="str">"Computer Vision"</span></div>
+        <div class="code-line indent2">]</div>
+        <div class="code-line indent"><span class="kw">def</span> <span class="fn">build</span>(self, idea):</div>
+        <div class="code-line indent2"><span class="kw">return</span> <span class="str">"Amazing Product 🚀"</span></div>
+        <div class="code-line blink-line">_</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURED PROJECTS -->
+<section class="featured">
+  <div class="section-header">
+    <span class="section-num">01</span>
+    <h2>Featured Work</h2>
+    <a href="projects.html" class="see-all">See all projects →</a>
+  </div>
+
+  <div class="featured-grid">
+
+    <div class="feat-card big" onclick="location.href='projects.html#trading'">
+      <div class="feat-tag">Trading • AI • Finance</div>
+      <h3>AlphaSignal Pro</h3>
+      <p>AI-powered multi-market trading bot with real-time signals, 10+ technical indicators, candlestick charts, and Telegram alerts.</p>
+      <div class="feat-tech">
+        <span>Python</span><span>Flask</span><span>Chart.js</span><span>CCXT</span>
+      </div>
+      <div class="feat-arrow">→</div>
+      <div class="feat-glow"></div>
+    </div>
+
+    <div class="feat-card" onclick="location.href='projects.html#gym'">
+      <div class="feat-tag">AI • Computer Vision</div>
+      <h3>GymBuddy Pro</h3>
+      <p>Real-time AI fitness coach using MediaPipe pose detection. Tracks 8 exercises with form scoring.</p>
+      <div class="feat-tech">
+        <span>Python</span><span>MediaPipe</span><span>OpenCV</span>
+      </div>
+      <div class="feat-arrow">→</div>
+      <div class="feat-glow"></div>
+    </div>
+
+    <div class="feat-card" onclick="location.href='projects.html#blockchain'">
+      <div class="feat-tag">Web3 • Blockchain</div>
+      <h3>BlockPay Chain</h3>
+      <p>Custom ERC-20 token with blockchain transactions, wallet integration and USD/PKR converter.</p>
+      <div class="feat-tech">
+        <span>Solidity</span><span>Web3.js</span><span>Ethereum</span>
+      </div>
+      <div class="feat-arrow">→</div>
+      <div class="feat-glow"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SKILLS STRIP -->
+<section class="skills-strip">
+  <div class="strip-inner">
+    <span>Python</span><span class="dot-sep">◆</span>
+    <span>JavaScript</span><span class="dot-sep">◆</span>
+    <span>Flask</span><span class="dot-sep">◆</span>
+    <span>AI / ML</span><span class="dot-sep">◆</span>
+    <span>Computer Vision</span><span class="dot-sep">◆</span>
+    <span>Web3 / Blockchain</span><span class="dot-sep">◆</span>
+    <span>C++</span><span class="dot-sep">◆</span>
+    <span>Digital Marketing</span><span class="dot-sep">◆</span>
+    <span>Graphic Design</span><span class="dot-sep">◆</span>
+    <span>Python</span><span class="dot-sep">◆</span>
+    <span>JavaScript</span><span class="dot-sep">◆</span>
+    <span>Flask</span><span class="dot-sep">◆</span>
+    <span>AI / ML</span><span class="dot-sep">◆</span>
+    <span>Computer Vision</span><span class="dot-sep">◆</span>
+    <span>Web3 / Blockchain</span><span class="dot-sep">◆</span>
+    <span>C++</span><span class="dot-sep">◆</span>
+    <span>Digital Marketing</span><span class="dot-sep">◆</span>
+    <span>Graphic Design</span><span class="dot-sep">◆</span>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="cta-inner">
+    <span class="cta-tag">Let's build something</span>
+    <h2>Got a project in mind?</h2>
+    <p>I build intelligent, beautiful, and functional digital products. Let's create something extraordinary together.</p>
+    <a href="contact.html" class="btn-primary large">Start a conversation →</a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">NexTech<span>Labs</span></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 Muhammad Yasir — NexTech Labs</div>
+  </div>
+</footer>
+
+<script src="portfolio_script.js"></script>
+</body>
+</html>

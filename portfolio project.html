@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects — NexTech Labs</title>
+  <link rel="stylesheet" href="portfolio_style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Cabinet+Grotesk:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-dot" id="cursorDot"></div>
+<div class="noise"></div>
+
+<nav class="nav" id="nav">
+  <div class="nav-logo">
+    <span class="logo-bracket">[</span>NexTech<span class="logo-accent">Labs</span><span class="logo-bracket">]</span>
+  </div>
+  <div class="nav-links">
+    <a href="index.html" class="nav-link">Home</a>
+    <a href="projects.html" class="nav-link active">Projects</a>
+    <a href="about.html" class="nav-link">About</a>
+    <a href="contact.html" class="nav-link">Contact</a>
+  </div>
+  <div class="nav-status"><span class="status-dot"></span><span>Available for work</span></div>
+</nav>
+
+<section class="page-hero">
+  <div class="hero-bg"><div class="hero-glow g1"></div></div>
+  <div class="page-hero-content">
+    <span class="page-num">02</span>
+    <h1>All Projects<span class="title-dot">.</span></h1>
+    <p>5 real-world projects built with passion and precision</p>
+  </div>
+</section>
+
+<section class="projects-section">
+
+  <!-- PROJECT 1 -->
+  <div class="project-card" id="trading">
+    <div class="project-num">01</div>
+    <div class="project-content">
+      <div class="project-tags">
+        <span class="ptag finance">Finance</span>
+        <span class="ptag ai">AI</span>
+        <span class="ptag web">Web</span>
+      </div>
+      <h2>AlphaSignal Pro</h2>
+      <p class="project-subtitle">AI-Powered Multi-Market Trading Bot</p>
+      <p class="project-desc">
+        A professional-grade trading intelligence system that fetches real-time market data from Binance and Yahoo Finance, computes 10+ technical indicators, and generates precise BUY/SELL/HOLD signals. Features include candlestick charts with EMA, Bollinger Bands, VWAP overlays, premium/discount zones, supply & demand areas, automated stop-loss and take-profit calculations, and real-time Telegram alerts.
+      </p>
+      <div class="project-highlights">
+        <div class="highlight-item">
+          <span class="hi-icon">📊</span>
+          <span>10+ Technical Indicators (RSI, MACD, ADX, CCI, MFI, Stochastic)</span>
+        </div>
+        <div class="highlight-item">
+          <span class="hi-icon">🎯</span>
+          <span>Smart Stop Loss + 3 Take Profit levels with Risk/Reward ratio</span>
+        </div>
+        <div class="highlight-item">
+          <span class="hi-icon">📱</span>
+          <span>Real-time Telegram alerts on strong signals</span>
+        </div>
+        <div class="highlight-item">
+          <span class="hi-icon">🔄</span>
+          <span>Backtesting engine with win rate & profit factor</span>
+        </div>
+      </div>
+      <div class="project-tech">
+        <span>Python</span><span>Flask</span><span>Chart.js</span>
+        <span>CCXT</span><span>Pandas</span><span>TA-Lib</span><span>yFinance</span>
+      </div>
+      <div class="project-problem">
+        <span class="prob-label">Problem Solved</span>
+        <p>Retail traders make emotional decisions. This bot provides data-driven, objective signals removing human bias from trading.</p>
+      </div>
+    </div>
+    <div class="project-visual trading-visual">
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-dot g"></span><span class="vc-dot y"></span><span class="vc-dot r"></span>
+          <span>AlphaSignal Pro</span>
+        </div>
+        <div class="signal-display buy">🚀 STRONG BUY</div>
+        <div class="signal-stats">
+          <div><span>RSI</span><b>34.2</b></div>
+          <div><span>ADX</span><b>28.5</b></div>
+          <div><span>MACD</span><b>+0.024</b></div>
+        </div>
+        <div class="sl-tp">
+          <div class="sl">SL: 67,200</div>
+          <div class="tp">TP: 69,800</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 2 -->
+  <div class="project-card reverse" id="gym">
+    <div class="project-num">02</div>
+    <div class="project-content">
+      <div class="project-tags">
+        <span class="ptag ai">AI</span>
+        <span class="ptag cv">Computer Vision</span>
+        <span class="ptag web">Web</span>
+      </div>
+      <h2>GymBuddy Pro</h2>
+      <p class="project-subtitle">AI Real-Time Fitness Coach</p>
+      <p class="project-desc">
+        An intelligent fitness coaching system that uses MediaPipe pose detection and OpenCV to analyze workout form in real-time via webcam or uploaded video. The AI tracks 33 body landmarks to count reps, score form accuracy, detect errors like knee valgus or back rounding, and provide instant corrective feedback for 8 major exercises.
+      </p>
+      <div class="project-highlights">
+        <div class="highlight-item">
+          <span class="hi-icon">🏋️</span>
+          <span>8 exercises: Squat, Push-up, Lunge, Bicep Curl, Deadlift, Plank & more</span>
+        </div>
+        <div class="highlight-item">
+          <span class="hi-icon">🎯</span>
+          <span>Real-time form scoring 0-100% with error detection</span>
+        </div>
+        <div class="highlight-item">
+          <span class="hi-icon">📹</span>
+          <span>Live webcam + video upload analysis</span>
+        </div>
+        <div class="highlight-item">
+          <span class="hi-icon">🔥</span>
+          <span>Calorie tracking + set history dashboard</span>
+        </div>
+      </div>
+      <div class="project-tech">
+        <span>Python</span><span>Flask</span><span>MediaPipe</span>
+        <span>OpenCV</span><span>NumPy</span><span>JavaScript</span>
+      </div>
+      <div class="project-problem">
+        <span class="prob-label">Problem Solved</span>
+        <p>Personal trainers are expensive. This AI coach gives professional-level form feedback to anyone, anywhere, for free.</p>
+      </div>
+    </div>
+    <div class="project-visual gym-visual">
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-dot g"></span><span class="vc-dot y"></span><span class="vc-dot r"></span>
+          <span>GymBuddy Pro</span>
+        </div>
+        <div class="pose-display">
+          <div class="pose-figure">🧍</div>
+          <div class="pose-dots">
+            <div class="pdot" style="top:15%;left:48%"></div>
+            <div class="pdot" style="top:28%;left:35%"></div>
+            <div class="pdot" style="top:28%;left:62%"></div>
+            <div class="pdot" style="top:50%;left:40%"></div>
+            <div class="pdot" style="top:50%;left:58%"></div>
+          </div>
+        </div>
+        <div class="form-score-display">
+          <span>FORM SCORE</span>
+          <div class="score-bar-mini">
+            <div class="score-fill" style="width:87%"></div>
+          </div>
+          <b>87%</b>
+        </div>
+        <div class="rep-counter">REPS: <b>12</b></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 3 -->
+  <div class="project-card" id="blockchain">
+    <div class="project-num">03</div>
+    <div class="project-content">
+      <div class="project-tags">
+        <span class="ptag web3">Web3</span>
+        <span class="ptag blockchain">Blockchain</span>
+      </div>
+      <h2>BlockPay Chain</h2>
+      <p class="project-subtitle">Blockchain Transaction System + Custom Token</p>
+      <p class="project-desc">
+        A complete blockchain ecosystem featuring a custom ERC-20 token deployed on Ethereum testnet, peer-to-peer transaction system, MetaMask wallet integration, and a real-time USD to PKR currency converter. Built with Solidity smart contracts and Web3.js frontend integration.
+      </p>
+      <div class="project-highlights">
+        <div class="highlight-item"><span class="hi-icon">🪙</span><span>Custom ERC-20 token on Ethereum testnet</span></div>
+        <div class="highlight-item"><span class="hi-icon">🔗</span><span>Peer-to-peer blockchain transactions</span></div>
+        <div class="highlight-item"><span class="hi-icon">👛</span><span>MetaMask wallet integration</span></div>
+        <div class="highlight-item"><span class="hi-icon">💱</span><span>Real-time USD to PKR converter</span></div>
+      </div>
+      <div class="project-tech">
+        <span>Solidity</span><span>Web3.js</span><span>Ethereum</span>
+        <span>MetaMask</span><span>JavaScript</span><span>HTML/CSS</span>
+      </div>
+      <div class="project-problem">
+        <span class="prob-label">Problem Solved</span>
+        <p>Traditional banking is slow and expensive for cross-border transfers. This blockchain solution enables instant, low-cost transactions.</p>
+      </div>
+    </div>
+    <div class="project-visual blockchain-visual">
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-dot g"></span><span class="vc-dot y"></span><span class="vc-dot r"></span>
+          <span>BlockPay Chain</span>
+        </div>
+        <div class="block-chain">
+          <div class="block">B1</div>
+          <div class="chain-line"></div>
+          <div class="block">B2</div>
+          <div class="chain-line"></div>
+          <div class="block active">B3</div>
+        </div>
+        <div class="tx-display">
+          <div class="tx-row"><span>TX Hash</span><b>0x7f3a...</b></div>
+          <div class="tx-row"><span>Amount</span><b>0.05 ETH</b></div>
+          <div class="tx-row"><span>Status</span><b class="confirmed">✓ Confirmed</b></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 4 -->
+  <div class="project-card reverse" id="agent">
+    <div class="project-num">04</div>
+    <div class="project-content">
+      <div class="project-tags">
+        <span class="ptag ai">AI</span>
+        <span class="ptag web">Web</span>
+      </div>
+      <h2>NextAgent AI</h2>
+      <p class="project-subtitle">Personal AI Assistant & Idea Generator</p>
+      <p class="project-desc">
+        An intelligent AI assistant designed to help users brainstorm ideas, solve problems, and get personalized guidance. The agent understands context, remembers conversation history, and provides actionable, creative suggestions tailored to each user's needs across business, tech, and creative domains.
+      </p>
+      <div class="project-highlights">
+        <div class="highlight-item"><span class="hi-icon">🧠</span><span>Context-aware AI conversation engine</span></div>
+        <div class="highlight-item"><span class="hi-icon">💡</span><span>Business & tech idea generation</span></div>
+        <div class="highlight-item"><span class="hi-icon">🎯</span><span>Personalized recommendations</span></div>
+        <div class="highlight-item"><span class="hi-icon">📝</span><span>Multi-domain expertise assistance</span></div>
+      </div>
+      <div class="project-tech">
+        <span>Python</span><span>AI/LLM</span><span>Flask</span>
+        <span>JavaScript</span><span>REST API</span>
+      </div>
+      <div class="project-problem">
+        <span class="prob-label">Problem Solved</span>
+        <p>People struggle to validate and develop ideas. This AI agent provides instant expert-level guidance and creative brainstorming support.</p>
+      </div>
+    </div>
+    <div class="project-visual agent-visual">
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-dot g"></span><span class="vc-dot y"></span><span class="vc-dot r"></span>
+          <span>NextAgent AI</span>
+        </div>
+        <div class="chat-display">
+          <div class="chat-msg user">How do I grow my startup?</div>
+          <div class="chat-msg ai">Here are 3 proven strategies: 1) Focus on product-market fit first... 2) Build in public... 3) Leverage AI tools...</div>
+          <div class="chat-cursor">▋</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PROJECT 5 -->
+  <div class="project-card" id="handtrack">
+    <div class="project-num">05</div>
+    <div class="project-content">
+      <div class="project-tags">
+        <span class="ptag cv">Computer Vision</span>
+        <span class="ptag ai">AI</span>
+      </div>
+      <h2>HandVision Pro</h2>
+      <p class="project-subtitle">Advanced Real-Time Hand Tracking System</p>
+      <p class="project-desc">
+        A sophisticated computer vision system that tracks hand movements and gestures in real-time using advanced ML models. Detects 21 hand landmarks with sub-pixel accuracy, recognizes custom gestures, and can be used for touchless UI control, sign language recognition, and interactive applications.
+      </p>
+      <div class="project-highlights">
+        <div class="highlight-item"><span class="hi-icon">✋</span><span>21-point hand landmark detection</span></div>
+        <div class="highlight-item"><span class="hi-icon">⚡</span><span>Real-time 60fps processing</span></div>
+        <div class="highlight-item"><span class="hi-icon">🤟</span><span>Custom gesture recognition</span></div>
+        <div class="highlight-item"><span class="hi-icon">🖥️</span><span>Touchless UI control capability</span></div>
+      </div>
+      <div class="project-tech">
+        <span>Python</span><span>MediaPipe</span><span>OpenCV</span>
+        <span>NumPy</span><span>TensorFlow</span>
+      </div>
+      <div class="project-problem">
+        <span class="prob-label">Problem Solved</span>
+        <p>Traditional input devices limit human-computer interaction. Hand tracking enables natural, touchless control for accessibility and future interfaces.</p>
+      </div>
+    </div>
+    <div class="project-visual hand-visual">
+      <div class="visual-card">
+        <div class="vc-header">
+          <span class="vc-dot g"></span><span class="vc-dot y"></span><span class="vc-dot r"></span>
+          <span>HandVision Pro</span>
+        </div>
+        <div class="hand-display">
+          <div class="hand-icon">✋</div>
+          <div class="hand-points">
+            <div class="hpoint" style="top:10%;left:45%"></div>
+            <div class="hpoint" style="top:20%;left:25%"></div>
+            <div class="hpoint" style="top:20%;left:38%"></div>
+            <div class="hpoint" style="top:20%;left:52%"></div>
+            <div class="hpoint" style="top:20%;left:65%"></div>
+            <div class="hpoint" style="top:35%;left:20%"></div>
+            <div class="hpoint" style="top:35%;left:35%"></div>
+            <div class="hpoint" style="top:35%;left:50%"></div>
+            <div class="hpoint" style="top:35%;left:65%"></div>
+          </div>
+        </div>
+        <div class="gesture-label">GESTURE: <b>OPEN PALM</b></div>
+        <div class="landmarks-count">21 Landmarks Detected ✓</div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">NexTech<span>Labs</span></div>
+    <div class="footer-links">
+      <a href="index.html">Home</a>
+      <a href="projects.html">Projects</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </div>
+    <div class="footer-copy">© 2025 Muhammad Yasir — NexTech Labs</div>
+  </div>
+</footer>
+
+<script src="portfolio_script.js"></script>
+</body>
+</html>
